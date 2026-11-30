@@ -13,14 +13,6 @@
       <link>https://www.pbsfm.org.au/program/black-wax</link>
     </image>
     <item>
-      <title>Untitled - 2026-09-14</title>
-      <link>https://www.pbsfm.org.au/program/black-wax/2026-09-14/11-00-00</link>
-      <author>Adam Rudegeair</author>
-      <enclosure url="https://airnet.org.au/omnystudio/3pbs/black-wax/2026-09-14+11:00:00/aac_mid.m4a" type="audio/mp4"/>
-      <guid>https://www.pbsfm.org.au/program/black-wax/2026-09-14/11-00-00</guid>
-      <pubDate>2026-09-14</pubDate>
-    </item>
-    <item>
       <title>Interview with Kris Davis</title>
       <link>https://www.pbsfm.org.au/program/black-wax/2026-09-21/11-00-00</link>
       <author>Adam Rudegeair</author>
@@ -103,6 +95,14 @@
       <enclosure url="https://airnet.org.au/omnystudio/3pbs/black-wax/2026-11-23+11:00:00/aac_mid.m4a" type="audio/mp4"/>
       <guid>https://www.pbsfm.org.au/program/black-wax/2026-11-23/11-00-00</guid>
       <pubDate>2026-11-23</pubDate>
+    </item>
+    <item>
+      <title>Babe: Elaborato, Future Noir, and Funk!</title>
+      <link>https://www.pbsfm.org.au/program/black-wax/2026-11-30/11-00-00</link>
+      <author>Adam Rudegeair</author>
+      <enclosure url="https://airnet.org.au/omnystudio/3pbs/black-wax/2026-11-30+11:00:00/aac_mid.m4a" type="audio/mp4"/>
+      <guid>https://www.pbsfm.org.au/program/black-wax/2026-11-30/11-00-00</guid>
+      <pubDate>2026-11-30</pubDate>
     </item>
   </channel>
 </rss>
