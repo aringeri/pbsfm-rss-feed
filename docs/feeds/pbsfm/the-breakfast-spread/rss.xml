@@ -36,14 +36,6 @@ Opening Theme: Boards Of Canada - Olson&lt;/p&gt;
       <link>https://www.pbsfm.org.au/program/the-breakfast-spread</link>
     </image>
     <item>
-      <title>Untitled - 2026-11-17</title>
-      <link>https://www.pbsfm.org.au/program/the-breakfast-spread/2026-11-17/06-00-00</link>
-      <author>Claire Dickson and Milo Eastwood</author>
-      <enclosure url="https://airnet.org.au/omnystudio/3pbs/the-breakfast-spread/2026-11-17+06:00:00/aac_mid.m4a" type="audio/mp4"/>
-      <guid>https://www.pbsfm.org.au/program/the-breakfast-spread/2026-11-17/06-00-00</guid>
-      <pubDate>2026-11-17</pubDate>
-    </item>
-    <item>
       <title>Lauren Yim presents The Breakfast Spread </title>
       <link>https://www.pbsfm.org.au/program/the-breakfast-spread/2026-11-18/06-00-00</link>
       <author>Claire Dickson and Milo Eastwood</author>
@@ -132,6 +124,20 @@ Opening Theme: Boards Of Canada - Olson&lt;/p&gt;
       <enclosure url="https://airnet.org.au/omnystudio/3pbs/the-breakfast-spread/2026-12-01+06:00:00/aac_mid.m4a" type="audio/mp4"/>
       <guid>https://www.pbsfm.org.au/program/the-breakfast-spread/2026-12-01/06-00-00</guid>
       <pubDate>2026-12-01</pubDate>
+    </item>
+    <item>
+      <title>Untitled - 2026-12-02</title>
+      <link>https://www.pbsfm.org.au/program/the-breakfast-spread/2026-12-02/06-00-00</link>
+      <description>&lt;p&gt;Thanks to Grace Robinson for joining me for a chat and playing three songs live in the studio.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://gracerobinson1.bandcamp.com/album/choppy" target="_blank"&gt;Buy Grace’s debut album &lt;em&gt;choppy&lt;/em&gt; on Bandcamp&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://tickets.oztix.com.au/outlet/event/01d3ffc0-7f34-4b50-becc-a69b9603bb91" target="_blank"&gt;Tickets for the album launch at Shotkickers, Thornbury, on Friday 4 December&lt;/a&gt;&lt;/p&gt;
+</description>
+      <author>Claire Dickson and Milo Eastwood</author>
+      <enclosure url="https://airnet.org.au/omnystudio/3pbs/the-breakfast-spread/2026-12-02+06:00:00/aac_mid.m4a" type="audio/mp4"/>
+      <guid>https://www.pbsfm.org.au/program/the-breakfast-spread/2026-12-02/06-00-00</guid>
+      <pubDate>2026-12-02</pubDate>
     </item>
   </channel>
 </rss>
