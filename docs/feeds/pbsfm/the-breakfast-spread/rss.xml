@@ -36,14 +36,6 @@ Opening Theme: Boards Of Canada - Olson&lt;/p&gt;
       <link>https://www.pbsfm.org.au/program/the-breakfast-spread</link>
     </image>
     <item>
-      <title>Lauren Yim presents The Breakfast Spread </title>
-      <link>https://www.pbsfm.org.au/program/the-breakfast-spread/2026-11-18/06-00-00</link>
-      <author>Claire Dickson and Milo Eastwood</author>
-      <enclosure url="https://airnet.org.au/omnystudio/3pbs/the-breakfast-spread/2026-11-18+06:00:00/aac_mid.m4a" type="audio/mp4"/>
-      <guid>https://www.pbsfm.org.au/program/the-breakfast-spread/2026-11-18/06-00-00</guid>
-      <pubDate>2026-11-18</pubDate>
-    </item>
-    <item>
       <title>The Breakfast Spread with Milo Eastwood</title>
       <link>https://www.pbsfm.org.au/program/the-breakfast-spread/2026-11-19/06-00-00</link>
       <author>Claire Dickson and Milo Eastwood</author>
@@ -138,6 +130,20 @@ Opening Theme: Boards Of Canada - Olson&lt;/p&gt;
       <enclosure url="https://airnet.org.au/omnystudio/3pbs/the-breakfast-spread/2026-12-02+06:00:00/aac_mid.m4a" type="audio/mp4"/>
       <guid>https://www.pbsfm.org.au/program/the-breakfast-spread/2026-12-02/06-00-00</guid>
       <pubDate>2026-12-02</pubDate>
+    </item>
+    <item>
+      <title>Untitled - 2026-12-03</title>
+      <link>https://www.pbsfm.org.au/program/the-breakfast-spread/2026-12-03/06-00-00</link>
+      <description>&lt;p&gt;Thanks to Monte Morgan for joining me at 7:30am to talk about his debut solo album &lt;em&gt;Natural Selection&lt;/em&gt;, and to Xavier Bacash of Now Always Fades for playing Musical Chairs at 8am.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://www.moshtix.com.au/v2/event/monte-morgan-presents-natural-selection/202281" target="_blank"&gt;Monte Morgan at The Night Cat, Friday 11 December&lt;/a&gt;&lt;br&gt;
+&lt;a href="https://moshtix.com.au/v2/event/now-always-fades-coalesce-album-launch/200727?skin=thenightcat" target="_blank"&gt;Now Always Fades at The Night Cat, Saturday 5 December&lt;/a&gt;&lt;br&gt;
+&lt;a href="https://northernundergroundrecords.bandcamp.com/album/coalesce" target="_blank"&gt;Buy &lt;em&gt;Coalesce&lt;/em&gt; on vinyl via Bandcamp&lt;/a&gt;&lt;/p&gt;
+</description>
+      <author>Claire Dickson and Milo Eastwood</author>
+      <enclosure url="https://airnet.org.au/omnystudio/3pbs/the-breakfast-spread/2026-12-03+06:00:00/aac_mid.m4a" type="audio/mp4"/>
+      <guid>https://www.pbsfm.org.au/program/the-breakfast-spread/2026-12-03/06-00-00</guid>
+      <pubDate>2026-12-03</pubDate>
     </item>
   </channel>
 </rss>
