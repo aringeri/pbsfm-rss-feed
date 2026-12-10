@@ -19,22 +19,6 @@
       <link>https://www.pbsfm.org.au/program/game-jams</link>
     </image>
     <item>
-      <title>Game Jams v11</title>
-      <link>https://www.pbsfm.org.au/program/game-jams/2026-07-09/02-00-00</link>
-      <description>&lt;p&gt;Equal parts psychedelic, jazzy, and chippy. &lt;/p&gt;
-
-&lt;p&gt;Listen back to my chat with Sydney-based musician Freyja Garbett about her latest album Sowden House, composed for the upcoming VR game of the same name.&lt;/p&gt;
-
-&lt;p&gt;Also featuring some upcoming music by Adelaide-based sound designer and composer Chris Norton for the incremental mining game Rock Bottom.&lt;/p&gt;
-
-&lt;p&gt;I also sneak in a handful of favourites and throwbacks in this episode, including some game-y vaporwave in anticipation of Always Open broadcasting their final episode on the 17th.&lt;/p&gt;
-</description>
-      <author>Matt Schenkel</author>
-      <enclosure url="https://airnet.org.au/omnystudio/3pbs/game-jams/2026-07-09+02:00:00/aac_mid.m4a" type="audio/mp4"/>
-      <guid>https://www.pbsfm.org.au/program/game-jams/2026-07-09/02-00-00</guid>
-      <pubDate>2026-07-09</pubDate>
-    </item>
-    <item>
       <title>Game Jams v12</title>
       <link>https://www.pbsfm.org.au/program/game-jams/2026-07-23/02-00-00</link>
       <description>&lt;p&gt;Downtempo, ambient, organic, with a handful of film and other game-adjacent music.&lt;/p&gt;
@@ -175,6 +159,14 @@
       <enclosure url="https://airnet.org.au/omnystudio/3pbs/game-jams/2026-11-26+02:00:00/aac_mid.m4a" type="audio/mp4"/>
       <guid>https://www.pbsfm.org.au/program/game-jams/2026-11-26/02-00-00</guid>
       <pubDate>2026-11-26</pubDate>
+    </item>
+    <item>
+      <title>Game Jams v22</title>
+      <link>https://www.pbsfm.org.au/program/game-jams/2026-12-10/02-00-00</link>
+      <author>Matt Schenkel</author>
+      <enclosure url="https://airnet.org.au/omnystudio/3pbs/game-jams/2026-12-10+02:00:00/aac_mid.m4a" type="audio/mp4"/>
+      <guid>https://www.pbsfm.org.au/program/game-jams/2026-12-10/02-00-00</guid>
+      <pubDate>2026-12-10</pubDate>
     </item>
   </channel>
 </rss>
