@@ -36,14 +36,6 @@ Opening Theme: Boards Of Canada - Olson&lt;/p&gt;
       <link>https://www.pbsfm.org.au/program/the-breakfast-spread</link>
     </image>
     <item>
-      <title>Untitled - 2026-11-26</title>
-      <link>https://www.pbsfm.org.au/program/the-breakfast-spread/2026-11-26/06-00-00</link>
-      <author>Claire Dickson and Milo Eastwood</author>
-      <enclosure url="https://airnet.org.au/omnystudio/3pbs/the-breakfast-spread/2026-11-26+06:00:00/aac_mid.m4a" type="audio/mp4"/>
-      <guid>https://www.pbsfm.org.au/program/the-breakfast-spread/2026-11-26/06-00-00</guid>
-      <pubDate>2026-11-26</pubDate>
-    </item>
-    <item>
       <title>Untitled - 2026-11-27</title>
       <link>https://www.pbsfm.org.au/program/the-breakfast-spread/2026-11-27/06-00-00</link>
       <author>Claire Dickson and Milo Eastwood</author>
@@ -146,6 +138,16 @@ Opening Theme: Boards Of Canada - Olson&lt;/p&gt;
       <enclosure url="https://airnet.org.au/omnystudio/3pbs/the-breakfast-spread/2026-12-10+06:00:00/aac_mid.m4a" type="audio/mp4"/>
       <guid>https://www.pbsfm.org.au/program/the-breakfast-spread/2026-12-10/06-00-00</guid>
       <pubDate>2026-12-10</pubDate>
+    </item>
+    <item>
+      <title>Untitled - 2026-12-11</title>
+      <link>https://www.pbsfm.org.au/program/the-breakfast-spread/2026-12-11/06-00-00</link>
+      <description>&lt;p&gt;Big thanks to Data Flow for joining me for an interview and guest mix. Catch them at &lt;a href="https://www.linesapp.co/event/1800-play-x-helix-discs-2026-12-19-angel-music-bar-melbourne" target="_blank"&gt;1800 Play x Helix Discs at Angel Music Bar on Saturday 19 December&lt;/a&gt;.&lt;/p&gt;
+</description>
+      <author>Claire Dickson and Milo Eastwood</author>
+      <enclosure url="https://airnet.org.au/omnystudio/3pbs/the-breakfast-spread/2026-12-11+06:00:00/aac_mid.m4a" type="audio/mp4"/>
+      <guid>https://www.pbsfm.org.au/program/the-breakfast-spread/2026-12-11/06-00-00</guid>
+      <pubDate>2026-12-11</pubDate>
     </item>
   </channel>
 </rss>

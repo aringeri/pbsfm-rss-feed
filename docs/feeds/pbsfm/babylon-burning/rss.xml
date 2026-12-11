@@ -13,16 +13,6 @@
       <link>https://www.pbsfm.org.au/program/babylon-burning</link>
     </image>
     <item>
-      <title>RIP Jackie Jackson</title>
-      <link>https://www.pbsfm.org.au/program/babylon-burning/2026-09-26/17-00-00</link>
-      <description>&lt;p&gt;Paying respect to the Jamaican bass player Clifton "Jackie" Jackson, who passed away on 23 September at the age of 79, with a small selection of the rocksteady and reggae classics he played on. Also revisiting the Caution riddim on Stingray Records and the Passionate riddim from ZJ Heno, and featuring new music from Lone Ark, Dreadsquad, Kelissa, Cali P, and Australian producer Chasm - plus nuff more.&lt;/p&gt;
-</description>
-      <author>Jesse I</author>
-      <enclosure url="https://airnet.org.au/omnystudio/3pbs/babylon-burning/2026-09-26+17:00:00/aac_mid.m4a" type="audio/mp4"/>
-      <guid>https://www.pbsfm.org.au/program/babylon-burning/2026-09-26/17-00-00</guid>
-      <pubDate>2026-09-26</pubDate>
-    </item>
-    <item>
       <title>bun it down</title>
       <link>https://www.pbsfm.org.au/program/babylon-burning/2026-10-03/17-00-00</link>
       <description>&lt;p&gt;&lt;span style="color:rgb(0, 0, 0); font-family:aptos,aptos_embeddedfont,aptos_msfontservice,calibri,helvetica,sans-serif; font-size:12pt"&gt;&lt;strong&gt;Paying respect to the late dancehall legend Lt Stitchie  (1965-2026) and the king of calypso, Mighty Sparrow (1935-2026). Plus some dubs and vocals from Vibronics ahead of their Melbourne show, a throwback to Xterminator's version of the Get In The Groove riddim from 1998, some classic 70s roots, and even a touch of reggae hiphop for good measure.&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;
@@ -121,6 +111,14 @@
       <enclosure url="https://airnet.org.au/omnystudio/3pbs/babylon-burning/2026-12-05+17:00:00/aac_mid.m4a" type="audio/mp4"/>
       <guid>https://www.pbsfm.org.au/program/babylon-burning/2026-12-05/17-00-00</guid>
       <pubDate>2026-12-05</pubDate>
+    </item>
+    <item>
+      <title>Babylon Burning presented by Carol Quinlan</title>
+      <link>https://www.pbsfm.org.au/program/babylon-burning/2026-12-12/17-00-00</link>
+      <author>Jesse I</author>
+      <enclosure url="https://airnet.org.au/omnystudio/3pbs/babylon-burning/2026-12-12+17:00:00/aac_mid.m4a" type="audio/mp4"/>
+      <guid>https://www.pbsfm.org.au/program/babylon-burning/2026-12-12/17-00-00</guid>
+      <pubDate>2026-12-12</pubDate>
     </item>
   </channel>
 </rss>
