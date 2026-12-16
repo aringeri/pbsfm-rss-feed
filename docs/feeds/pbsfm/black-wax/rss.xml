@@ -13,14 +13,6 @@
       <link>https://www.pbsfm.org.au/program/black-wax</link>
     </image>
     <item>
-      <title>Happy Birthday Thelonious Monk</title>
-      <link>https://www.pbsfm.org.au/program/black-wax/2026-10-05/11-00-00</link>
-      <author>Adam Rudegeair</author>
-      <enclosure url="https://airnet.org.au/omnystudio/3pbs/black-wax/2026-10-05+11:00:00/aac_mid.m4a" type="audio/mp4"/>
-      <guid>https://www.pbsfm.org.au/program/black-wax/2026-10-05/11-00-00</guid>
-      <pubDate>2026-10-05</pubDate>
-    </item>
-    <item>
       <title>Interview with Electric Self</title>
       <link>https://www.pbsfm.org.au/program/black-wax/2026-10-12/11-00-00</link>
       <author>Adam Rudegeair</author>
@@ -99,6 +91,14 @@
       <enclosure url="https://airnet.org.au/omnystudio/3pbs/black-wax/2026-12-14+11:00:00/aac_mid.m4a" type="audio/mp4"/>
       <guid>https://www.pbsfm.org.au/program/black-wax/2026-12-14/11-00-00</guid>
       <pubDate>2026-12-14</pubDate>
+    </item>
+    <item>
+      <title>Interview with Harry Connick Jr and Annual Xmas Special!</title>
+      <link>https://www.pbsfm.org.au/program/black-wax/2026-12-21/11-00-00</link>
+      <author>Adam Rudegeair</author>
+      <enclosure url="https://airnet.org.au/omnystudio/3pbs/black-wax/2026-12-21+11:00:00/aac_mid.m4a" type="audio/mp4"/>
+      <guid>https://www.pbsfm.org.au/program/black-wax/2026-12-21/11-00-00</guid>
+      <pubDate>2026-12-21</pubDate>
     </item>
   </channel>
 </rss>
