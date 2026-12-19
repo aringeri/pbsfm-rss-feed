@@ -13,16 +13,6 @@
       <link>https://www.pbsfm.org.au/program/babylon-burning</link>
     </image>
     <item>
-      <title>bun it down</title>
-      <link>https://www.pbsfm.org.au/program/babylon-burning/2026-10-03/17-00-00</link>
-      <description>&lt;p&gt;&lt;span style="color:rgb(0, 0, 0); font-family:aptos,aptos_embeddedfont,aptos_msfontservice,calibri,helvetica,sans-serif; font-size:12pt"&gt;&lt;strong&gt;Paying respect to the late dancehall legend Lt Stitchie  (1965-2026) and the king of calypso, Mighty Sparrow (1935-2026). Plus some dubs and vocals from Vibronics ahead of their Melbourne show, a throwback to Xterminator's version of the Get In The Groove riddim from 1998, some classic 70s roots, and even a touch of reggae hiphop for good measure.&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;
-</description>
-      <author>Jesse I</author>
-      <enclosure url="https://airnet.org.au/omnystudio/3pbs/babylon-burning/2026-10-03+17:00:00/aac_mid.m4a" type="audio/mp4"/>
-      <guid>https://www.pbsfm.org.au/program/babylon-burning/2026-10-03/17-00-00</guid>
-      <pubDate>2026-10-03</pubDate>
-    </item>
-    <item>
       <title>bang-a-lang</title>
       <link>https://www.pbsfm.org.au/program/babylon-burning/2026-10-10/17-00-00</link>
       <description>&lt;div style='font-family: Aptos, "Aptos_EmbeddedFont", "Aptos_MSFontService", Calibri, Helvetica, sans-serif; font-size: 12pt; color: rgb(0, 0, 0);'&gt; &lt;/div&gt;
@@ -119,6 +109,16 @@
       <enclosure url="https://airnet.org.au/omnystudio/3pbs/babylon-burning/2026-12-12+17:00:00/aac_mid.m4a" type="audio/mp4"/>
       <guid>https://www.pbsfm.org.au/program/babylon-burning/2026-12-12/17-00-00</guid>
       <pubDate>2026-12-12</pubDate>
+    </item>
+    <item>
+      <title>fighting for change</title>
+      <link>https://www.pbsfm.org.au/program/babylon-burning/2026-12-19/17-00-00</link>
+      <description>&lt;p&gt;&lt;span style="color:rgb(0, 0, 0); font-family:aptos,aptos_embeddedfont,aptos_msfontservice,calibri,helvetica,sans-serif; font-size:12pt"&gt;Featuring new protest music from Marcus Gad, Willz &amp;amp; Kabaka Pyramid... new tunes from Perfect Giddimani, D'Yani,, Samory I, Turbulence, and Queen Omega... local releases from Mista Savona &amp;amp; Jah Wise, and Rubi Du from Aoteraroa... Wyclef Jean's new reggae album (!) with some big collaborations... and throwbacks from the late 60s through to the mid 80s in the first hour.&lt;/span&gt;&lt;/p&gt;
+</description>
+      <author>Jesse I</author>
+      <enclosure url="https://airnet.org.au/omnystudio/3pbs/babylon-burning/2026-12-19+17:00:00/aac_mid.m4a" type="audio/mp4"/>
+      <guid>https://www.pbsfm.org.au/program/babylon-burning/2026-12-19/17-00-00</guid>
+      <pubDate>2026-12-19</pubDate>
     </item>
   </channel>
 </rss>
