@@ -19,14 +19,6 @@
       <link>https://www.pbsfm.org.au/program/mystic-brew</link>
     </image>
     <item>
-      <title>Mystic Brew #587</title>
-      <link>https://www.pbsfm.org.au/program/mystic-brew/2026-10-13/09-00-00</link>
-      <author>Mike Gurrieri</author>
-      <enclosure url="https://airnet.org.au/omnystudio/3pbs/mystic-brew/2026-10-13+09:00:00/aac_mid.m4a" type="audio/mp4"/>
-      <guid>https://www.pbsfm.org.au/program/mystic-brew/2026-10-13/09-00-00</guid>
-      <pubDate>2026-10-13</pubDate>
-    </item>
-    <item>
       <title>Mystic Brew #588: Erica Tucceri &amp; Finn Rees</title>
       <link>https://www.pbsfm.org.au/program/mystic-brew/2026-10-20/09-00-00</link>
       <description>&lt;p&gt;Local jazz superstars Erica Tucceri &amp;amp; Finn Rees drop by for a Mystic Brew and a very special duo performance in-studio on the eve of their respective full band shows at the Melbourne International Jazz Festival before they make their way back to the UK.&lt;/p&gt;
@@ -119,6 +111,16 @@
       <enclosure url="https://airnet.org.au/omnystudio/3pbs/mystic-brew/2026-12-22+09:00:00/aac_mid.m4a" type="audio/mp4"/>
       <guid>https://www.pbsfm.org.au/program/mystic-brew/2026-12-22/09-00-00</guid>
       <pubDate>2026-12-22</pubDate>
+    </item>
+    <item>
+      <title>Mystic Brew #597: Best of 2026</title>
+      <link>https://www.pbsfm.org.au/program/mystic-brew/2026-12-29/09-00-00</link>
+      <description>&lt;p&gt;Mike shares his favourites from 2026 for a 4 hour end of year special! Listen to the second half of the show on the Boogie Beat Suite page.&lt;/p&gt;
+</description>
+      <author>Mike Gurrieri</author>
+      <enclosure url="https://airnet.org.au/omnystudio/3pbs/mystic-brew/2026-12-29+09:00:00/aac_mid.m4a" type="audio/mp4"/>
+      <guid>https://www.pbsfm.org.au/program/mystic-brew/2026-12-29/09-00-00</guid>
+      <pubDate>2026-12-29</pubDate>
     </item>
   </channel>
 </rss>
